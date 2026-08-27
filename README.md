@@ -8,8 +8,8 @@ Estudante de **Engenharia de Software** pela Universidade do Estado do Pará (UE
 
 ###  Sobre Mim
 
--  Cursando Engenharia de Software na **UEPA** 4/8 
--  Cursando Segurança Cibernética na **FIAP** 1/4
+-  Cursando Engenharia de Software na **UEPA** 5/8 
+-  Cursando Segurança Cibernética na **FIAP** 2/4
 -  Focado em aprender e atuar na área de **Cibersegurança**, com interesse em cloud security e DevSecOps
 -  Desenvolvendo projetos práticos com **Python** e com o foco em segurança e boas práticas
 -  Buscando aprendizado contínuo em programação, segurança, inglês técnico e performance pessoal
@@ -18,7 +18,7 @@ Estudante de **Engenharia de Software** pela Universidade do Estado do Pará (UE
 
 ###  Projetos em Andamento
 
-Topologia de rede completa de uma empresa ficticia 
+Projto bootcamo em websocket 
 
 ---
 
