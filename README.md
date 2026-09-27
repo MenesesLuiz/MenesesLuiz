@@ -16,11 +16,6 @@ Estudante de **Engenharia de Software** pela Universidade do Estado do Pará (UE
 
 ---
 
-###  Projetos em Andamento
-
-Projto bootcamo em websocket 
-
----
 
 ###  Tecnologias e Ferramentas
 
