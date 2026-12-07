@@ -14,7 +14,6 @@
 </style>
 <rect width="1280" height="400" fill="#161616"/>
 <g stroke="#9a958c" stroke-opacity=".14"><line x1="80" y1="0" x2="80" y2="400"/><line x1="160" y1="0" x2="160" y2="400"/><line x1="240" y1="0" x2="240" y2="400"/><line x1="320" y1="0" x2="320" y2="400"/><line x1="400" y1="0" x2="400" y2="400"/><line x1="480" y1="0" x2="480" y2="400"/><line x1="560" y1="0" x2="560" y2="400"/><line x1="640" y1="0" x2="640" y2="400"/><line x1="720" y1="0" x2="720" y2="400"/><line x1="800" y1="0" x2="800" y2="400"/><line x1="880" y1="0" x2="880" y2="400"/><line x1="960" y1="0" x2="960" y2="400"/><line x1="1040" y1="0" x2="1040" y2="400"/><line x1="1120" y1="0" x2="1120" y2="400"/><line x1="1200" y1="0" x2="1200" y2="400"/></g>
-<circle cx="1010" cy="200" r="150" fill="#d7261e"/>
 <text x="80" y="92" font-family="K6" font-size="15" letter-spacing="5" fill="#d7261e" class="up" style="animation-delay:.1s">MENESESLUIZZ.VERCEL.APP</text>
 <text x="74" y="222" font-family="S" font-size="132" letter-spacing="2" fill="#f2ecdf" class="up" style="animation-delay:.2s">LUIZ MENESES</text>
 <rect x="80" y="246" width="200" height="8" fill="#d7261e" class="bar"/>
