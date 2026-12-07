@@ -1,12 +1,17 @@
-### Olá! Eu sou o Luiz Felipe
+<a href="https://menesesluizz.vercel.app"><img src="assets/banner.svg" width="100%" alt="Luiz Meneses: Software Engineering, Cyber Defense, AI Agents"/></a>
 
-🇺🇸 [Read in English](https://github.com/MenesesLuiz/MenesesLuiz-English)
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=K2D&weight=600&size=22&pause=1200&color=D7261E&center=true&vCenter=true&width=620&lines=Agentes+de+IA+seguros+e+audit%C3%A1veis;Ciberseguran%C3%A7a+%C2%B7+AWS+%C2%B7+MCP;Sites+com+React%2C+Astro+e+GSAP" alt=""/>
+
+🇺🇸 [Read in English](https://github.com/MenesesLuiz/MenesesLuiz-English) · 🌐 [Portfólio](https://menesesluizz.vercel.app)
+
+</div>
 
 Estudante de **Engenharia de Software** (UEPA) e de **Defesa Cibernética** (FIAP), estagiário na **Compass UOL (AI/R)** na fellowship AWS AI FDE Agentic Payments. Construo agentes de IA seguros e auditáveis, conectados a sistemas reais, e desenvolvo sites como freelancer.
 
-🌐 **Portfólio:** [menesesluizz.vercel.app](https://menesesluizz.vercel.app)
-
 ---
+
 
 ### Projetos em destaque
 
@@ -38,8 +43,19 @@ Estudante de **Engenharia de Software** (UEPA) e de **Defesa Cibernética** (FIA
 
 ---
 
+### Contribuições
+
+<div align="center">
+<img width="80%" src="https://streak-stats.demolab.com?user=MenesesLuiz&locale=pt_BR&hide_border=true&background=161616&ring=D7261E&fire=D7261E&currStreakLabel=F2ECDF&sideLabels=F2ECDF&currStreakNum=F2ECDF&sideNums=F2ECDF&dates=9A958C" alt=""/>
+<img width="100%" src="https://raw.githubusercontent.com/MenesesLuiz/MenesesLuiz/output/snake.svg" alt=""/>
+</div>
+
+---
+
 ### Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/menesesluizf/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:menesesluizf@gmail.com)
 [![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=flat-square&logo=vercel&logoColor=white)](https://menesesluizz.vercel.app)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:22375a,100:d7261e" width="100%" alt=""/>
