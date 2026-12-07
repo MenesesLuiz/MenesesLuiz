@@ -58,4 +58,4 @@ Estudante de **Engenharia de Software** (UEPA) e de **Defesa Cibernética** (FIA
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:menesesluizf@gmail.com)
 [![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=flat-square&logo=vercel&logoColor=white)](https://menesesluizz.vercel.app)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:22375a,100:d7261e" width="100%" alt=""/>
+<a href="https://menesesluizz.vercel.app"><img src="assets/footer.svg" width="100%" alt="Luiz Meneses, menesesluizz.vercel.app"/></a>
