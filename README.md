@@ -2,6 +2,8 @@
 
 <div align="center">
 
+### [↑ Clique aqui no banner para abrir meu portfólio ↑](https://menesesluizz.vercel.app)
+
 <img src="https://readme-typing-svg.demolab.com?font=K2D&weight=600&size=22&pause=1200&color=D7261E&center=true&vCenter=true&width=620&lines=Agentes+de+IA+seguros+e+audit%C3%A1veis;Ciberseguran%C3%A7a+%C2%B7+AWS+%C2%B7+MCP;Sites+com+React%2C+Astro+e+GSAP" alt=""/>
 
 🇺🇸 [Read in English](https://github.com/MenesesLuiz/MenesesLuiz-English) · 🌐 [Portfólio](https://menesesluizz.vercel.app)
@@ -21,7 +23,7 @@ Estudante de **Engenharia de Software** (UEPA) e de **Defesa Cibernética** (FIA
 | [**ChatPay**](https://github.com/MenesesLuiz/Chatbot-pagamentos-MCP) | Chatbot de pagamentos com LLM local e servidor MCP: Pix e cartão, transação atômica, JWT e Argon2. |
 | [**Honeypot TCP na AWS**](https://github.com/MenesesLuiz/HoneyPotTCP-AWS) | Sensor em EC2 que registra conexões no MySQL, rodando como serviço systemd com permissão mínima. |
 | [**Realtime Chat**](https://github.com/MenesesLuiz/Projeto-Bootcamp-WebSockets) | Chat em tempo real com WebSocket, API Node.js/TypeScript e frontend React. |
-| [**Portfólio**](https://github.com/MenesesLuiz/menesesluizz) | Meu site pessoal, com React, GSAP e three.js. |
+| [**VigiSOC**](https://github.com/MenesesLuiz/VigiSOC) | Agente de IA que tria alertas de segurança e só paga por inteligência de ameaças quando ela pode mudar a decisão: x402 na Base Sepolia e carteira no AWS KMS. |
 
 ---
 
